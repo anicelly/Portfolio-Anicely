@@ -2,8 +2,6 @@
 
 Personal front-end portfolio built with HTML, CSS, and JavaScript. It is designed to present my work, skills, and contact information in a clean and recruiter-friendly way.
 
-Demo: https://portfolio-anicely.vercel.app
-
 ## What this project shows
 - Responsive layout for desktop and mobile
 - Clear project presentation with live links
@@ -29,8 +27,6 @@ This portfolio is the main entry point for recruiters. It highlights my front-en
 # Portfólio Anicely
 
 Portfólio front-end pessoal criado com HTML, CSS e JavaScript. O objetivo é apresentar meu trabalho, minhas habilidades e meus contatos de forma clara e profissional.
-
-Demo: https://portfolio-anicely.vercel.app
 
 ## O que este projeto mostra
 - Layout responsivo para desktop e mobile
